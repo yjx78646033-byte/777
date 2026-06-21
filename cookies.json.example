@@ -1,0 +1,15 @@
+﻿{
+  "_说明": "将此文件重命名为 cookies.json 并填入你的cookie即可启用高级功能",
+  "xueqiu": {
+    "_说明": "雪球网 cookie，用于追踪高手实盘组合",
+    "cookie": ""
+  },
+  "ths": {
+    "_说明": "同花顺 cookie，默认由 adata 自动生成，配置后可覆盖",
+    "cookie": ""
+  },
+  "eastmoney": {
+    "_说明": "东方财富 cookie，部分高级接口需要",
+    "cookie": ""
+  }
+}
